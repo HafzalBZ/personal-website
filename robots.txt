@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://hafzal.com/sitemap.xml
+Sitemap: https://hafzalx.com/sitemap.xml
