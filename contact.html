@@ -13,6 +13,10 @@
     <meta property="og:title" content="Contact | Startup Infrastructure Consultant">
     <meta property="og:description" content="Let's build your infrastructure the right way. Contact for startup IT infrastructure consulting and system architecture design.">
     <meta property="og:image" content="https://hafzal.com/assets/images/me_skydiving.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="hafzal - Contact">
     
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image">
@@ -20,6 +24,7 @@
     <meta property="twitter:title" content="Contact | Startup Infrastructure Consultant">
     <meta property="twitter:description" content="Let's build your infrastructure the right way.">
     <meta property="twitter:image" content="https://hafzal.com/assets/images/me_skydiving.jpg">
+    <meta property="twitter:image:alt" content="hafzal - Contact">
     
     <title>Contact | Startup Infrastructure Consultant</title>
     
@@ -68,15 +73,33 @@
         <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Contact</h1>
         <p class="text-2xl text-gray-600 mb-12">Let's Build Your Infrastructure the Right Way</p>
 
-        <div class="grid md:grid-cols-2 gap-12">
+        <div>
             <!-- Contact Information -->
-            <div>
+            <div class="max-w-2xl">
                 <h2 class="text-2xl font-semibold text-gray-900 mb-6">Get in Touch</h2>
                 <div class="space-y-6">
                     <div>
                         <h3 class="text-sm mono text-gray-500 uppercase tracking-wide mb-2">Email</h3>
-                        <a href="mailto:hafzal@checkboard.com" class="text-gray-900 hover:text-gray-700 transition-colors">
-                            hafzal@checkboard.com
+                        <a href="mailto:consult.hafzal@gmail.com" class="text-gray-900 hover:text-gray-700 transition-colors">
+                            consult.hafzal@gmail.com
+                        </a>
+                    </div>
+                    <div>
+                        <h3 class="text-sm mono text-gray-500 uppercase tracking-wide mb-2">WhatsApp</h3>
+                        <a href="https://wa.me/919746749504" class="text-gray-900 hover:text-gray-700 transition-colors" target="_blank" rel="noopener noreferrer">
+                            +91 9746749504
+                        </a>
+                    </div>
+                    <div>
+                        <h3 class="text-sm mono text-gray-500 uppercase tracking-wide mb-2">GitHub</h3>
+                        <a href="https://github.com/HafzalBZ" class="text-gray-900 hover:text-gray-700 transition-colors" target="_blank" rel="noopener noreferrer">
+                            github.com/HafzalBZ
+                        </a>
+                    </div>
+                    <div>
+                        <h3 class="text-sm mono text-gray-500 uppercase tracking-wide mb-2">LinkedIn</h3>
+                        <a href="https://www.linkedin.com/in/hafzal-software-infra" class="text-gray-900 hover:text-gray-700 transition-colors" target="_blank" rel="noopener noreferrer">
+                            linkedin.com/in/hafzal-software-infra
                         </a>
                     </div>
                     <div class="pt-6">
@@ -89,7 +112,8 @@
                 </div>
             </div>
 
-            <!-- Contact Form -->
+            <!-- Contact Form - Commented out (not connected to backend) -->
+            <!--
             <div>
                 <h2 class="text-2xl font-semibold text-gray-900 mb-6">Send a Message</h2>
                 <form class="space-y-6" id="contact-form">
@@ -144,6 +168,7 @@
                     </p>
                 </form>
             </div>
+            -->
         </div>
     </main>
 
@@ -170,16 +195,16 @@
             });
         }
 
-        // Contact form handling (static - no backend)
-        const contactForm = document.getElementById('contact-form');
-        if (contactForm) {
-            contactForm.addEventListener('submit', (e) => {
-                e.preventDefault();
-                // In a real implementation, this would send data to a backend
-                alert('Form submitted! In production, this would send an email. For now, please contact hafzal@checkboard.com directly.');
-                contactForm.reset();
-            });
-        }
+        // Contact form handling - commented out (form is commented out)
+        // const contactForm = document.getElementById('contact-form');
+        // if (contactForm) {
+        //     contactForm.addEventListener('submit', (e) => {
+        //         e.preventDefault();
+        //         // In a real implementation, this would send data to a backend
+        //         alert('Form submitted! In production, this would send an email. For now, please contact consult.hafzal@gmail.com directly.');
+        //         contactForm.reset();
+        //     });
+        // }
     </script>
 </body>
 </html>
