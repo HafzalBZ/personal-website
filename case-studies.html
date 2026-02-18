@@ -14,13 +14,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://hafzalx.com/case-studies.html">
-    <meta name="description" content="Case studies: scalable Laravel platform, Spring Boot backend system, and Flutter + Laravel mobile ecosystem. Real examples of startup infrastructure. Book a call to discuss your project.">
+    <meta name="description" content="Equifax credential rotation case study: Kubernetes CronJob + Laravel automation that removed manual secret rotation, improved reliability, and strengthened startup security operations.">
+    <meta name="author" content="hafzal">
     
     <!-- Open Graph / Facebook -->
-    <meta property="og:type" content="website">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="hafzalx">
+    <meta property="og:locale" content="en_US">
     <meta property="og:url" content="https://hafzalx.com/case-studies.html">
-    <meta property="og:title" content="Case Studies | Scalable Startup Infrastructure Examples">
-    <meta property="og:description" content="Real examples of scalable infrastructure and architecture design for startups. Book a call to discuss. Laravel, Spring Boot, and Flutter case studies.">
+    <meta property="og:title" content="Automated Equifax Credential Rotation Pipeline | Case Study">
+    <meta property="og:description" content="How I built an automated Kubernetes + Laravel pipeline to rotate Equifax credentials with minimal human intervention and safer cross-environment propagation.">
     <meta property="og:image" content="https://hafzalx.com/assets/images/me_skydiving_small.jpg">
     <meta property="og:image:type" content="image/jpeg">
     <meta property="og:image:width" content="1200">
@@ -30,12 +33,50 @@
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image">
     <meta property="twitter:url" content="https://hafzalx.com/case-studies.html">
-    <meta property="twitter:title" content="Case Studies | Scalable Startup Infrastructure Examples">
-    <meta property="twitter:description" content="Real examples of scalable infrastructure and architecture design for startups. Book a call to discuss.">
+    <meta property="twitter:title" content="Automated Equifax Credential Rotation Pipeline | Case Study">
+    <meta property="twitter:description" content="A real production case study on automating Equifax secret rotation using Kubernetes CronJob and Laravel command orchestration.">
     <meta property="twitter:image" content="https://hafzalx.com/assets/images/me_skydiving_small.jpg">
     <meta property="twitter:image:alt" content="hafzal - Case Studies">
     
-    <title>Case Studies | Scalable Startup Infrastructure Examples</title>
+    <title>Automated Equifax Credential Rotation Pipeline | Case Study</title>
+
+    <!-- LinkedIn / article context -->
+    <meta property="article:section" content="Case Study">
+    <meta property="article:tag" content="Kubernetes">
+    <meta property="article:tag" content="Laravel">
+    <meta property="article:tag" content="Security Automation">
+    <meta property="article:tag" content="Startup Infrastructure">
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "TechArticle",
+        "headline": "Automated Equifax Credential Rotation Pipeline",
+        "description": "A production case study detailing Kubernetes-scheduled Laravel automation for Equifax credential rotation, resilience controls, and cross-environment secret propagation.",
+        "author": {
+            "@type": "Person",
+            "name": "hafzal",
+            "url": "https://hafzalx.com/"
+        },
+        "publisher": {
+            "@type": "Person",
+            "name": "hafzal"
+        },
+        "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://hafzalx.com/case-studies.html"
+        },
+        "url": "https://hafzalx.com/case-studies.html",
+        "keywords": [
+            "Kubernetes CronJob",
+            "Laravel Artisan",
+            "Security Automation",
+            "Credential Rotation",
+            "Startup Infrastructure"
+        ]
+    }
+    </script>
     
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <style>
@@ -78,188 +119,190 @@
     </header>
     
     <!-- Main Content -->
-    <main class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-20">
-        <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Case Studies</h1>
-        <p class="text-xl text-gray-600 mb-12">Real examples of scalable infrastructure and architecture design</p>
+    <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10 md:py-16">
+        <section class="mb-10">
+            <div class="rounded-2xl border border-gray-200 bg-gradient-to-br from-gray-50 to-white p-8 md:p-12">
+                <p class="mono text-xs uppercase tracking-widest text-gray-500 mb-4">Security Automation Case Study</p>
+                <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Automated Equifax Credential Rotation Pipeline</h1>
+                <p class="text-lg text-gray-700 max-w-3xl">
+                    Minimal human intervention, safer secret lifecycle, and resilient cross-environment propagation.
+                    Built with Kubernetes scheduling, Laravel command orchestration, and controlled fallback paths.
+                </p>
+                <div class="mt-6 flex flex-wrap gap-2">
+                    <span class="text-xs px-3 py-1 rounded-full bg-gray-900 text-white mono">Kubernetes CronJob</span>
+                    <span class="text-xs px-3 py-1 rounded-full bg-gray-900 text-white mono">Laravel Artisan</span>
+                    <span class="text-xs px-3 py-1 rounded-full bg-gray-900 text-white mono">REST + SOAP</span>
+                    <span class="text-xs px-3 py-1 rounded-full bg-gray-900 text-white mono">Feature Flag Safety</span>
+                    <span class="text-xs px-3 py-1 rounded-full bg-gray-900 text-white mono">Idempotent Scheduling</span>
+                </div>
+            </div>
+        </section>
 
-        <!-- Case Study 1 -->
-        <article class="mb-16 border-b border-gray-200 pb-16" itemscope itemtype="https://schema.org/CaseStudy">
-            <div class="mb-6">
-                <span class="text-xs mono text-gray-500 uppercase tracking-wide">Laravel Platform</span>
+        <section class="grid md:grid-cols-2 gap-6 mb-10">
+            <div class="rounded-xl border border-gray-200 p-6 bg-white">
+                <h2 class="text-xl font-semibold mb-3">What this solves</h2>
+                <ul class="space-y-2 text-gray-700">
+                    <li>Prevents service disruption from expired third-party credentials.</li>
+                    <li>Eliminates brittle manual secret rotation across environments.</li>
+                    <li>Adds measurable operational safety through automation and alerts.</li>
+                </ul>
             </div>
-            <h2 class="text-3xl font-semibold text-gray-900 mb-6">Scalable Laravel-Based Platform</h2>
-            
-            <div class="space-y-6">
-                <div>
-                    <h3 class="text-lg font-semibold text-gray-900 mb-3">Challenge</h3>
-                    <p class="text-gray-700 leading-relaxed">
-                        A startup needed to build a multi-tenant SaaS platform that could scale from hundreds to tens of thousands of users. 
-                        The initial MVP needed to ship quickly, but the architecture had to support rapid growth without requiring a complete rewrite.
-                    </p>
-                </div>
-                
-                <div>
-                    <h3 class="text-lg font-semibold text-gray-900 mb-3">Architecture Decision</h3>
-                    <p class="text-gray-700 leading-relaxed mb-3">
-                        Designed a Laravel-based architecture with clear separation of concerns:
-                    </p>
-                    <ul class="list-disc list-inside text-gray-700 space-y-2 ml-4">
-                        <li>Multi-tenant database architecture with tenant isolation at the application layer</li>
-                        <li>Service-oriented structure with clear boundaries between modules</li>
-                        <li>API-first design to support future mobile and third-party integrations</li>
-                        <li>Queue-based job processing for background tasks and scalability</li>
-                        <li>Redis caching layer for frequently accessed data</li>
-                    </ul>
-                </div>
-                
-                <div>
-                    <h3 class="text-lg font-semibold text-gray-900 mb-3">Scaling Strategy</h3>
-                    <p class="text-gray-700 leading-relaxed mb-3">
-                        Implemented horizontal scaling capabilities from day one:
-                    </p>
-                    <ul class="list-disc list-inside text-gray-700 space-y-2 ml-4">
-                        <li>Stateless application servers that can scale horizontally</li>
-                        <li>Database read replicas for reporting and analytics queries</li>
-                        <li>Queue workers that scale independently based on workload</li>
-                        <li>CDN integration for static assets and API responses where appropriate</li>
-                        <li>Auto-scaling configuration for cloud infrastructure</li>
-                    </ul>
-                </div>
-                
-                <div>
-                    <h3 class="text-lg font-semibold text-gray-900 mb-3">Outcome</h3>
-                    <p class="text-gray-700 leading-relaxed">
-                        The platform launched on schedule and scaled from initial beta users to over 10,000 active tenants without requiring 
-                        architectural changes. The system handles traffic spikes gracefully and maintains sub-200ms API response times. 
-                        The clean architecture made it easy to add new features and onboard additional developers.
-                    </p>
-                </div>
+            <div class="rounded-xl border border-gray-200 p-6 bg-white">
+                <h2 class="text-xl font-semibold mb-3">Core design choices</h2>
+                <ul class="space-y-2 text-gray-700">
+                    <li><span class="mono">concurrencyPolicy: Forbid</span> to avoid parallel secret mutation.</li>
+                    <li>Provider-key targeting for safe manual fallback and low blast radius.</li>
+                    <li>Feature flag <span class="mono">config('equifax.enable_equifax_client_secret_renewal')</span> for mock-safe runs.</li>
+                </ul>
             </div>
-        </article>
+        </section>
 
-        <!-- Case Study 2 -->
-        <article class="mb-16 border-b border-gray-200 pb-16">
-            <div class="mb-6">
-                <span class="text-xs mono text-gray-500 uppercase tracking-wide">Spring Boot System</span>
-            </div>
-            <h2 class="text-3xl font-semibold text-gray-900 mb-6">Spring Boot Backend System</h2>
-            
-            <div class="space-y-6">
-                <div>
-                    <h3 class="text-lg font-semibold text-gray-900 mb-3">Challenge</h3>
-                    <p class="text-gray-700 leading-relaxed">
-                        A fintech startup needed a robust backend system to handle financial transactions, user management, and complex business logic. 
-                        The system needed to be secure, compliant, and capable of handling high transaction volumes with strict reliability requirements.
-                    </p>
-                </div>
-                
-                <div>
-                    <h3 class="text-lg font-semibold text-gray-900 mb-3">API Design</h3>
-                    <p class="text-gray-700 leading-relaxed mb-3">
-                        Designed a RESTful API with clear versioning and documentation:
-                    </p>
-                    <ul class="list-disc list-inside text-gray-700 space-y-2 ml-4">
-                        <li>RESTful endpoints following OpenAPI specifications</li>
-                        <li>API versioning strategy to support future changes without breaking clients</li>
-                        <li>Comprehensive request validation and error handling</li>
-                        <li>Rate limiting and authentication at the API gateway level</li>
-                        <li>Structured response formats with consistent error codes</li>
-                    </ul>
-                </div>
-                
-                <div>
-                    <h3 class="text-lg font-semibold text-gray-900 mb-3">Service Architecture</h3>
-                    <p class="text-gray-700 leading-relaxed mb-3">
-                        Built a microservices-oriented architecture using Spring Boot:
-                    </p>
-                    <ul class="list-disc list-inside text-gray-700 space-y-2 ml-4">
-                        <li>Separate services for user management, transactions, and reporting</li>
-                        <li>Event-driven communication between services using message queues</li>
-                        <li>Centralized configuration management</li>
-                        <li>Distributed tracing for debugging across services</li>
-                        <li>Circuit breakers for resilience and fault tolerance</li>
-                    </ul>
-                </div>
-                
-                <div>
-                    <h3 class="text-lg font-semibold text-gray-900 mb-3">Deployment Strategy</h3>
-                    <p class="text-gray-700 leading-relaxed">
-                        Implemented containerized deployment with CI/CD pipelines. Services are deployed independently, 
-                        allowing for rapid iteration and zero-downtime deployments. Monitoring and alerting are integrated 
-                        to ensure system reliability and quick incident response.
-                    </p>
-                </div>
-            </div>
-        </article>
-
-        <!-- Case Study 3 -->
-        <article class="mb-16">
-            <div class="mb-6">
-                <span class="text-xs mono text-gray-500 uppercase tracking-wide">Full-Stack Ecosystem</span>
-            </div>
-            <h2 class="text-3xl font-semibold text-gray-900 mb-6">Mobile + Backend Ecosystem (Flutter + Laravel)</h2>
-            
-            <div class="space-y-6">
-                <div>
-                    <h3 class="text-lg font-semibold text-gray-900 mb-3">Challenge</h3>
-                    <p class="text-gray-700 leading-relaxed">
-                        A startup needed to build both a mobile application and web platform simultaneously. The system required 
-                        seamless data synchronization, offline capabilities, and a consistent user experience across platforms. 
-                        The architecture needed to support rapid feature development for both mobile and web.
-                    </p>
-                </div>
-                
-                <div>
-                    <h3 class="text-lg font-semibold text-gray-900 mb-3">Architecture Integration</h3>
-                    <p class="text-gray-700 leading-relaxed mb-3">
-                        Designed a unified backend that serves both platforms:
-                    </p>
-                    <ul class="list-disc list-inside text-gray-700 space-y-2 ml-4">
-                        <li>Laravel backend providing RESTful APIs for both mobile and web clients</li>
-                        <li>Shared authentication and authorization layer</li>
-                        <li>Consistent data models and business logic across platforms</li>
-                        <li>WebSocket support for real-time features in both mobile and web</li>
-                        <li>Shared caching and session management</li>
-                    </ul>
-                </div>
-                
-                <div>
-                    <h3 class="text-lg font-semibold text-gray-900 mb-3">Data Flow</h3>
-                    <p class="text-gray-700 leading-relaxed mb-3">
-                        Implemented efficient data synchronization:
-                    </p>
-                    <ul class="list-disc list-inside text-gray-700 space-y-2 ml-4">
-                        <li>Optimized API responses with pagination and filtering</li>
-                        <li>Incremental sync strategies for mobile offline support</li>
-                        <li>Efficient caching strategies to reduce API calls</li>
-                        <li>Background sync for mobile applications</li>
-                        <li>Real-time updates via WebSockets for critical data changes</li>
-                    </ul>
-                </div>
-                
-                <div>
-                    <h3 class="text-lg font-semibold text-gray-900 mb-3">System Maintainability</h3>
-                    <p class="text-gray-700 leading-relaxed">
-                        The unified backend architecture made it easy to add features that work across both platforms. 
-                        Business logic is centralized, reducing duplication and ensuring consistency. The Flutter mobile app 
-                        and Vue.js web application share the same API contracts, making it straightforward to maintain 
-                        feature parity and test integrations.
-                    </p>
-                </div>
-            </div>
-        </article>
-
-        <!-- CTA -->
-        <div class="bg-gray-50 border border-gray-200 rounded-lg p-8 text-center mt-16">
-            <h3 class="text-xl font-semibold text-gray-900 mb-3">Ready to Build Your Infrastructure?</h3>
-            <p class="text-gray-600 mb-6">
-                Let's discuss how I can help design and build scalable systems for your startup.
+        <section class="mb-10 rounded-xl border border-gray-200 p-6 bg-white">
+            <h2 class="text-2xl font-semibold mb-4">Case Study Description</h2>
+            <p class="text-gray-700 leading-relaxed">
+                Designed and delivered an automated credential-rotation pipeline for Equifax integrations to remove manual secret maintenance and reduce outage/security risk.
+                A Kubernetes CronJob runs a Laravel command weekly to detect expiring credentials, renew secrets via Equifax security APIs (SOAP/REST), update production credentials,
+                and propagate updates to dependent environments through authenticated cascade APIs. The workflow includes dry-run controls, manual fallback, idempotent scheduling behavior,
+                and proactive engineering alerts on failure.
             </p>
+        </section>
+
+        <section class="mb-10">
+            <h2 class="text-2xl font-semibold mb-4">Outcomes</h2>
+            <div class="grid sm:grid-cols-2 gap-4">
+                <div class="rounded-xl border border-gray-200 p-5 bg-white">
+                    <p class="text-sm text-gray-500 mb-2 mono">Operational Efficiency</p>
+                    <p class="text-gray-900 font-medium">Reduced manual credential-maintenance effort by <span class="mono">100%</span></p>
+                </div>
+                <div class="rounded-xl border border-gray-200 p-5 bg-white">
+                    <p class="text-sm text-gray-500 mb-2 mono">Reliability</p>
+                    <p class="text-gray-900 font-medium">Prevented expired-secret incidents by automatically managing <span class="mono">4+</span> provider secrets</p>
+                </div>
+                <div class="rounded-xl border border-gray-200 p-5 bg-white">
+                    <p class="text-sm text-gray-500 mb-2 mono">Governance</p>
+                    <p class="text-gray-900 font-medium">Standardized secret lifecycle controls across <span class="mono">Prod / Staging / UAT</span></p>
+                </div>
+                <div class="rounded-xl border border-gray-200 p-5 bg-white">
+                    <p class="text-sm text-gray-500 mb-2 mono">Incident Response</p>
+                    <p class="text-gray-900 font-medium">Improved secret-related MTTR through targeted alerts and trace IDs</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-10 rounded-xl border border-gray-200 p-6 bg-white">
+            <h2 class="text-2xl font-semibold mb-4">Architecture Diagram (System View)</h2>
+            <div class="overflow-x-auto">
+                <pre class="mermaid mono text-sm">
+flowchart LR
+    A[Kubernetes CronJob<br/>Wed 05:00 UTC] --> B[Laravel Artisan Command<br/>--cron-mode]
+    B --> C[EquifaxClientSecretService]
+    C --> D{Credentials expiring or stale?}
+    D -- No --> E[No-op success + logs]
+    D -- Yes --> F[Loop each provider key]
+    F --> G[Get access token<br/>SOAP or REST]
+    G --> H[Renew client secret]
+    H --> I[Replace local ProviderCredential]
+    I --> J[Propagate to Staging/UAT via Cascade API]
+    J --> K[Notify completion]
+    G --> L[Failure path]
+    H --> L
+    I --> L
+    J --> L
+    L --> M[Emergency alert to engineering]
+                </pre>
+            </div>
+        </section>
+
+        <section class="mb-10 rounded-xl border border-gray-200 p-6 bg-white">
+            <h2 class="text-2xl font-semibold mb-4">Sequence Diagram (Technical Flow)</h2>
+            <div class="overflow-x-auto">
+                <pre class="mermaid mono text-sm">
+sequenceDiagram
+    participant K8s as Kubernetes CronJob
+    participant Cmd as Artisan Command
+    participant Svc as EquifaxClientSecretService
+    participant DB as ProviderCredential DB
+    participant Eq as Equifax Security API
+    participant Cas as Cascade APIs (Staging/UAT)
+    participant Alert as Alerting
+
+    K8s->>Cmd: Run weekly job (--cron-mode)
+    Cmd->>Svc: renewClientSecretInCronMode()
+    Svc->>DB: Query keys near expiry
+    alt keys found
+        loop each key
+            Svc->>Eq: request token
+            Eq-->>Svc: token
+            Svc->>Eq: renew client secret
+            Eq-->>Svc: new secret + expiry
+            Svc->>DB: store new secret (replace old)
+            Svc->>Cas: push secret to staging/uat
+        end
+        Svc->>Alert: completion notification
+        Svc-->>Cmd: Success
+    else no key eligible
+        Svc-->>Cmd: Success (safe no-op)
+    end
+    opt any failure
+        Svc->>Alert: emergency notification with trace id
+        Svc-->>Cmd: Failed
+    end
+                </pre>
+            </div>
+        </section>
+
+        <section class="grid md:grid-cols-2 gap-6 mb-10">
+            <div class="rounded-xl border border-gray-200 p-6 bg-white">
+                <h2 class="text-xl font-semibold mb-3">Manual fallback mode</h2>
+                <div class="bg-gray-900 text-gray-100 rounded-lg p-4 overflow-x-auto">
+                    <pre class="mono text-xs leading-relaxed">admin:renew-equifax-provider-credentials --provider-key=equifax.unique_client_id
+admin:renew-equifax-provider-credentials --cron-mode --provider-key=equifax.unique_client_id</pre>
+                </div>
+            </div>
+            <div class="rounded-xl border border-gray-200 p-6 bg-white">
+                <h2 class="text-xl font-semibold mb-3">Anytime test plan</h2>
+                <ul class="space-y-2 text-gray-700">
+                    <li>Run with renewal disabled to test mock-safe flow.</li>
+                    <li>Execute <span class="mono">--cron-mode</span> and validate no-op/renew branches.</li>
+                    <li>Test single provider key path for targeted recovery.</li>
+                    <li>Simulate failed external response and verify alerts.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="grid md:grid-cols-2 gap-6 mb-14">
+            <div class="rounded-xl border border-gray-200 p-6 bg-white">
+                <h2 class="text-xl font-semibold mb-3">Idempotency notes</h2>
+                <ul class="space-y-2 text-gray-700">
+                    <li>Expiry-threshold filtering avoids unnecessary updates.</li>
+                    <li>No-op success when nothing is eligible keeps repeat runs safe.</li>
+                    <li>Per-provider replace semantics maintain a single valid secret state.</li>
+                </ul>
+            </div>
+            <div class="rounded-xl border border-gray-200 p-6 bg-white">
+                <h2 class="text-xl font-semibold mb-3">Safety controls</h2>
+                <ul class="space-y-2 text-gray-700">
+                    <li>Feature flag gate for production mutation.</li>
+                    <li>Non-overlapping scheduler policy.</li>
+                    <li>Emergency notifications and structured debug traces.</li>
+                    <li>Controlled blast radius via provider-key scoping.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="bg-gray-50 border border-gray-200 rounded-xl p-8 text-center">
+            <h3 class="text-2xl font-semibold text-gray-900 mb-3">Need this level of operational architecture?</h3>
+            <p class="text-gray-600 mb-6">I design and ship resilient systems for startup teams that need speed without sacrificing reliability.</p>
             <div class="flex flex-wrap gap-4 justify-center">
                 <a href="https://calendly.com/consult-hafzal" class="inline-block px-8 py-3 bg-gray-900 text-white rounded-lg hover:bg-gray-800 transition-colors font-medium" target="_blank" rel="noopener noreferrer">Schedule a Call</a>
                 <a href="contact.html" class="inline-block px-8 py-3 border-2 border-gray-900 text-gray-900 rounded-lg hover:bg-gray-50 transition-colors font-medium">Contact</a>
             </div>
-        </div>
+            <p class="text-sm text-gray-500 mt-5">Share this case study:</p>
+            <div class="mt-3 flex flex-wrap gap-3 justify-center">
+                <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fhafzalx.com%2Fcase-studies.html" target="_blank" rel="noopener noreferrer" class="inline-block px-4 py-2 text-sm border border-gray-300 rounded-lg hover:bg-white transition-colors">Share on LinkedIn</a>
+                <a href="https://hafzalx.com/case-studies.html" target="_blank" rel="noopener noreferrer" class="inline-block px-4 py-2 text-sm border border-gray-300 rounded-lg hover:bg-white transition-colors">Copyable Page URL</a>
+            </div>
+        </section>
     </main>
 
     <!-- Footer -->
@@ -285,6 +328,15 @@
                 mobileMenu.classList.toggle('hidden');
             });
         }
+    </script>
+    <script type="module">
+        import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+        mermaid.initialize({
+            startOnLoad: true,
+            theme: 'default',
+            securityLevel: 'loose',
+            flowchart: { curve: 'basis' }
+        });
     </script>
 </body>
 </html>
