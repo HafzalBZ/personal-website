@@ -14,7 +14,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://hafzalx.com/case-study-batch-csv-invite.html">
-    <meta name="description" content="Case study: a production-grade CSV ingestion + queue pipeline built in Laravel to process up to 20k rows safely under rate-limited dependencies, using atomic status claiming, per-client throttled dispatch, and manual recovery tooling.">
+    <meta name="description" content="Case study: a production-grade CSV ingestion + queue pipeline built in Laravel to process up to 1 million rows safely under rate-limited dependencies, using atomic status claiming, per-client throttled dispatch, and manual recovery tooling.">
     <meta name="author" content="hafzal">
     
     <!-- Open Graph / Facebook -->
@@ -23,7 +23,7 @@
     <meta property="og:locale" content="en_US">
     <meta property="og:url" content="https://hafzalx.com/case-study-batch-csv-invite.html">
     <meta property="og:title" content="Rate-Limited CSV Batch Processing (Laravel + Kubernetes) | Case Study">
-    <meta property="og:description" content="How I built an idempotent CSV-to-queue pipeline with per-client throttled dispatch, atomic status claiming, and operational recovery commands for rate-limited dependency services.">
+    <meta property="og:description" content="How I built an idempotent CSV-to-queue pipeline with per-client throttled dispatch, atomic status claiming, and operational recovery commands for rate-limited dependency services. Processed up to 1 million rows safely under rate-limited dependencies.">
     <meta property="og:image" content="https://hafzalx.com/assets/images/me_skydiving_small.jpg">
     <meta property="og:image:type" content="image/jpeg">
     <meta property="og:image:width" content="1200">
@@ -34,7 +34,7 @@
     <meta property="twitter:card" content="summary_large_image">
     <meta property="twitter:url" content="https://hafzalx.com/case-study-batch-csv-invite.html">
     <meta property="twitter:title" content="Rate-Limited CSV Batch Processing (Laravel + Kubernetes) | Case Study">
-    <meta property="twitter:description" content="A real production case study on ingesting and processing CSV batches under API rate limits using queues, atomic row locking, and Kubernetes scheduling.">
+    <meta property="twitter:description" content="A real production case study on ingesting and processing CSV batches under API rate limits using queues, atomic row locking, and Kubernetes scheduling. Processed up to 1 million rows safely under rate-limited dependencies.">
     <meta property="twitter:image" content="https://hafzalx.com/assets/images/me_skydiving_small.jpg">
     <meta property="twitter:image:alt" content="hafzal - Case Studies">
     
@@ -54,7 +54,7 @@
         "@context": "https://schema.org",
         "@type": "TechArticle",
         "headline": "Rate-Limited CSV Batch Processing (Laravel + Kubernetes)",
-        "description": "A production case study detailing a CSV ingestion + queue pipeline built in Laravel to process up to 20k rows safely under rate-limited dependencies, using atomic status claiming, per-client throttled dispatch, encryption at rest, and manual recovery tooling.",
+        "description": "A production case study detailing a CSV ingestion + queue pipeline built in Laravel to process up to 1 million rows safely under rate-limited dependencies, using atomic status claiming, per-client throttled dispatch, encryption at rest, and manual recovery tooling.",
         "author": {
             "@type": "Person",
             "name": "hafzal",
@@ -232,7 +232,7 @@ sequenceDiagram
     participant Dep as Rate-limited APIs
 
     Client->>API: POST /v2/client/users/batch/invite (CSV)
-    API->>API: Validate headers + rows (max 20k)
+    API->>API: Validate headers + rows (max 1 million)
     API->>Store: Stream upload CSV
     API->>DB: Create batch (pending) + store request context
     API->>Q: Enqueue ExtractRows job (batch)
