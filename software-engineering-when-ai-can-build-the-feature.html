@@ -2,8 +2,23 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>What Does It Mean to Be a Software Engineer When AI Can Build the Feature? | Hafzal</title><link rel="canonical" href="https://hafzalx.com/software-engineering-when-ai-can-build-the-feature.html"><meta name="description" content="How I review a feature built by Codex, and what I still need to learn from the customer before I approve it.">
 <meta property="og:type" content="article"><meta property="og:url" content="https://hafzalx.com/software-engineering-when-ai-can-build-the-feature.html"><meta property="og:title" content="What Does It Mean to Be a Software Engineer When AI Can Build the Feature?"><meta property="og:description" content="How I review a feature built by Codex, and what I still need to learn from the customer before I approve it.">
-<style>body{max-width:68ch;margin:3rem auto;padding:0 1.25rem;color:#202124;font:1.125rem/1.65 Georgia,serif}h1,h2,nav,small{font-family:system-ui,sans-serif}h1{font-size:clamp(2rem,5vw,3rem);line-height:1.1}h2{line-height:1.25;margin-top:2em}a{color:#244e73}blockquote{margin:1.5rem 0;padding-left:1.25rem;border-left:3px solid #758899}</style>
-</head><body><nav><a href="/">Hafzal</a></nav><main><article><h1>What Does It Mean to Be a Software Engineer When AI Can Build the Feature?</h1><small>Hafzal · December 18, 2026</small>
+<style>
+    * { box-sizing: border-box }
+    body { margin: 0; background: #faf9f6; color: #202922; font: 1.18rem/1.75 Georgia, serif }
+    nav, main { width: min(100% - 2.5rem, 62rem); margin: auto }
+    nav { display: flex; justify-content: space-between; align-items: baseline; padding: 1.2rem 0; border-bottom: 1px solid #c9cec5; font: .9rem system-ui, sans-serif }
+    nav a:first-child { font-weight: 700; font-size: 1.2rem }
+    a { color: #365b47; text-underline-offset: .2em }
+    a:hover { color: #182e20 }
+    header { padding: clamp(2.8rem, 7vw, 5.5rem) 0 2rem; border-bottom: 1px solid #c9cec5 }
+    h1 { max-width: 20ch; margin: 0 0 1.4rem; font: 500 clamp(2.5rem, 6vw, 4.75rem)/1.04 Georgia, serif; letter-spacing: -.04em; text-wrap: balance }
+    small { font: .85rem system-ui, sans-serif; color: #525f55 }
+    .prose { max-width: 66ch; margin: 2.5rem auto 5rem }
+    p { margin: 0 0 1.25em }
+    h2 { margin: 2.2em 0 .65em; font: 500 clamp(1.7rem, 4vw, 2.35rem)/1.15 Georgia, serif }
+    blockquote { margin: 1.8rem 0; padding: 1.4rem 1.6rem; background: #eaf0e8; border-left: 3px solid #536e54; font-style: italic }
+</style>
+</head><body><nav><a href="/">Hafzal</a><a href="case-studies.html">All case studies</a></nav><main><article><header><h1>What Does It Mean to Be a Software Engineer When AI Can Build the Feature?</h1><small>Hafzal · December 18, 2026</small></header><div class="prose">
 <p>A few months ago, I could ask Codex to build a microservice and then spend the most exhausting part of the task deciding which file to read first. The application entry point seemed like a sensible place to start. I’d follow a request into the service layer, reach a database write, and realize I needed to read the migration before I could judge that one line. By the time I found the table definition, I had half forgotten the question that sent me looking for it.</p>
 <p>That’s why 2026 stands out for me. I went from copying code out of a chat window to working with an agent that could take a feature all the way to a pull request. Then I found a second use for that same window. I could ask for help understanding what I was about to approve.</p>
 <h2>How we got here</h2>
@@ -21,4 +36,4 @@
 <p>That was my answer a few months ago. Now I wonder how often that next engineer will even come to me. When I want to understand a service, I can open the repository and ask Codex to trace a request all the way to the database. I can ask follow-up questions right there. Looking up who wrote the code and hoping they remember it feels like an increasingly roundabout way to get an answer. If the next engineer can do what I already do, where does that leave me?</p>
 <p>An entire infrastructure is more than I can build and hold in my head on my own. With an agent, I can take on a much larger piece of it. I can ask Codex to trace what happens, then check its explanation against the code. That still leaves the question of what should happen in the first place.</p>
 <p>Maybe I’ll answer differently in 2027. At the end of 2026, one part of the job still feels like mine. When a client asks for an optional field, I want to know what happens on the day they don’t have that information. Do they need to save their work and come back tomorrow? That answer changes what I ask Codex to build, what I look for in the pull request, and what I ask the client to try when it’s ready.</p>
-</article></main></body></html>
+</div></article></main></body></html>
